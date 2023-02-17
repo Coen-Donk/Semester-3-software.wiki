@@ -1,8 +1,21 @@
 Welcome to my portfolio for semester 3 software! 
 Note, around the end of this semester this portfolio will be moved to a website format, it's content will remain the same but the content will be removed from github.
 
-# ## individual project
+# individual project
 
 ## idea
 
-### 
+For my individual project I wanted to make use of the NASA Api's to display data about asteroids, space events, CME'S, NEO's etc. Since I already tried semester 3 once before, I did have a headstart about thinking of an idea for my project and wanted to make something that I was excited for and think could show everything that needed to be shown this semester.
+
+### First steps
+
+At the start I had a lot of ideas in my head of how to start out but began with writing up documentation, as I automatically assumed I had to make analysis and design documents again. However the second day I descoverd that, I didn't. Well I didn't have to make documentation unless I thought that I would be useful. That's why I only decided to make some basic user stories and put them on my github, 
+
+PUT A LINK TO THE USER STORIES HERE.
+
+ so that I could immediately start with experimenting with my code.
+
+I began work on a front-end as well as experimenting with the nasa API's, which thankfully went quite well. While working on the front-end I already had ideas about how I could potentially connect the front-end to the back-end while keeping loose coppeling in mind. After some searching I descovered something called web-sockets (which I would use in java). 
+
+LINK TO THE WEB-SOCKETS RESEARCH REPORT HERE
+
