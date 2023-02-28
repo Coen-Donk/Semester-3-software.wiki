@@ -97,10 +97,18 @@ When an API receives a requst it processes the request according to the paramete
 
 #### Advantages
 
-- Standardization:
+- Standardization: API's provide a standardized interface for software applications to interact with each other, enabling them to exchange data in a consistent and predictable way.
 
-- Flexibility:
+- Flexibility: API's can be easily integrated to different software applications and services.
 
-- Scalability:
+Disadvantages
 
-- Efficiency:
+- Complexity: API's can be complex to develop, implement and maintain, requiring knowledge and expertise in programming.
+
+- API's introduce new security concerns if they are not properly secured and authenticated, potentially exposing sensitive data to uunauthorized users.
+
+Reliance on third-party providers: API's can be used eventhough they are hosted by a third-party, this means that any essues in performance, availability or functionality is outside of your control. 
+
+Versioning: API's need to be versioned properly to maintain both backward compatibility for existing applications and adding new features to new applications.
+
+
