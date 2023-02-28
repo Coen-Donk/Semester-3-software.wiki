@@ -93,4 +93,14 @@ Once an access token or api key has been obtained, the application can make HTTP
 
 When an API receives a requst it processes the request according to the parameters provided and returns a response in a JSON or XML format. this response includes the requested data,along with any other types of data (e.g. error codes, timestamps).
 
+### What are the advantages and disadvantages of using Web Sockets for data transfer?
 
+#### Advantages
+
+- Standardization:
+
+- Flexibility:
+
+- Scalability:
+
+- Efficiency:
