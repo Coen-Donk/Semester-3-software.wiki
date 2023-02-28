@@ -73,6 +73,7 @@ Once the connection is established, messages can be send and received by both th
 
 - Complexity: Web sockets are more complex than traditional HTTP requests, requiring aditional knowledge and resources.
 
+### How does it compare to other communication protocols?
 
-
+🚧[Might require experimentation, is still a work in progress]🚧
 
