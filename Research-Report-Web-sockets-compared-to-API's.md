@@ -52,3 +52,27 @@ Once the connection is established, messages can be send and received by both th
  
 ### What are the advantages and disadvantages of using Web Sockets for data transfer?
 
+#### Advantages
+
+- Low latency: Since the connection is kept open and only closed once the client specifically asks to, there's no need to establish a new connection for each request.
+
+- Bi-directional communication: As mentioned previously, data can be sent bi-directional, allowing data to be both sent and received in both directions, simultaneously.
+
+- reduced overhead with connections: since only one connection is made each time (at least until the connection is closed), all information is stored and remains the entire session. e.g. DNS lookup, TCP connectoin setup and SSL negotiation. if each step is repeated continously, it means there's a lot of overhead and latency, Web sockets don't repeat the steps thanks to the persistent connection.
+
+- Real-time updates: Web sockets allow real time updates to be pushed to the client without the need for the client to make repeated requests to the server. Typically clients have to send repeated requests at regular intervals (such as every few seconds) to check for updates, even when there's no updates. 
+
+
+#### Disadvantages
+ 
+- Compatibility: Web sockets may not be supported on older web browsers.
+
+- Security: Web sockets introduces new security concerns such as cross-siste scripting (XSS) and denail of service (DoS) attacks.
+
+- Server overhead: The persistent connection has a down-side, since the connection is kept continiously it puts additional strain on the server which can impact performance.
+
+- Complexity: Web sockets are more complex than traditional HTTP requests, requiring aditional knowledge and resources.
+
+
+
+
