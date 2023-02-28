@@ -77,3 +77,20 @@ Once the connection is established, messages can be send and received by both th
 
 🚧[Might require experimentation, is still a work in progress]🚧
 
+
+***
+
+## 2. What is an API?
+
+###How does it work?
+
+An API (Application Programming Interface) is a set of programming instructions and standards for accessing a web-based software application or web tool. APIs define how different software components should interact and communicate with each other, allowing them to exchange data and execute tasks.
+API's typically provide a set of publicly accessible endpoints or URLs that can be accessed using HTTP requests.
+
+When an application wants to access an API, it usually first needs to obtain an access token or API key. The access token is used to authenticate the request and identify the user/application that is making the request.
+
+Once an access token or api key has been obtained, the application can make HTTP requests to the API's url using a set of instructions (e.g. REST or SOAP). these requests typically include a specific set of parameters such as the type of data to retrieve or the operations to perform.
+
+When an API receives a requst it processes the request according to the parameters provided and returns a response in a JSON or XML format. this response includes the requested data,along with any other types of data (e.g. error codes, timestamps).
+
+
