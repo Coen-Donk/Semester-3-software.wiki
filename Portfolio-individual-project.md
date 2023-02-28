@@ -11,7 +11,7 @@ For my individual project I wanted to make use of the NASA Api's to display data
 
 At the start I had a lot of ideas in my head of how to start out but began with writing up documentation, as I automatically assumed I had to make analysis and design documents again. However the second day I descoverd that, I didn't. Well I didn't have to make documentation unless I thought that I would be useful. That's why I only decided to make some basic user stories and put them on my github, 
 
-PUT A LINK TO THE USER STORIES HERE.
+(https://github.com/users/Coen-Donk/projects/1)
 
  so that I could immediately start with experimenting with my code.
 
