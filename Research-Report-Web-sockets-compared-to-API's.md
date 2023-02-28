@@ -82,7 +82,7 @@ Once the connection is established, messages can be send and received by both th
 
 ## 2. What is an API?
 
-###How does it work?
+### How does it work?
 
 An API (Application Programming Interface) is a set of programming instructions and standards for accessing a web-based software application or web tool. APIs define how different software components should interact and communicate with each other, allowing them to exchange data and execute tasks.
 API's typically provide a set of publicly accessible endpoints or URLs that can be accessed using HTTP requests.
