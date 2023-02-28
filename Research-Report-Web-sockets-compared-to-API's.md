@@ -101,7 +101,7 @@ When an API receives a requst it processes the request according to the paramete
 
 - Flexibility: API's can be easily integrated to different software applications and services.
 
-Disadvantages
+#### Disadvantages
 
 - Complexity: API's can be complex to develop, implement and maintain, requiring knowledge and expertise in programming.
 
@@ -112,3 +112,17 @@ Reliance on third-party providers: API's can be used eventhough they are hosted 
 Versioning: API's need to be versioned properly to maintain both backward compatibility for existing applications and adding new features to new applications.
 
 
+***
+
+## 3. What are some real-world applications of Web Sockets and API's?
+
+### How are they used in different industries and contexts?
+
+#### Web Sockets real-life applications 
+
+1. Gaming: Web Sockets are used in online gaming to provide real-time updates and communication between players.
+2. Finance: Web Sockets are used in finance as well for real-time updates of stock prices, currency rates etc.
+3. Social media: Web Sockets are used in social media in for example messaging services, so that messages are sent in real-time.
+4. logistics: Web Sockets are used in logistics to provide real-time updates of inventory levels and other product information. 
+
+#### API real-life applications
