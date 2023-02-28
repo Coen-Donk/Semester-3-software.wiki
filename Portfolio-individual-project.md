@@ -15,7 +15,9 @@ At the start I had a lot of ideas in my head of how to start out but began with 
 
  so that I could immediately start with experimenting with my code.
 
-I began work on a front-end as well as experimenting with the nasa API's, which thankfully went quite well. While working on the front-end I already had ideas about how I could potentially connect the front-end to the back-end while keeping loose coppeling in mind. After some searching I descovered something called web-sockets (which I would use in java). 
+I began work on a front-end as well as experimenting with the nasa API's, which thankfully went quite well. While working on the front-end I already had ideas about how I could potentially connect the front-end to the back-end while keeping loose coppeling in mind. After some searching I discovered something called web-sockets (which I would use in java). 
 
 LINK TO THE WEB-SOCKETS RESEARCH REPORT HERE
+
+Through the vacation I worked diligently to get the back-end connected to the front end through the web sockets, which ended up working in the end. for now my plan was to get the back-end set up  
 
