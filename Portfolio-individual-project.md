@@ -20,5 +20,8 @@ I began work on a front-end as well as experimenting with the nasa API's, which 
 
 Here you can find my research report: https://github.com/Coen-Donk/Semester-3-software/wiki/Research-Report-Web-sockets-compared-to-API's
 
-Through the vacation I worked diligently to get the back-end connected to the front end through the web sockets, which ended up working in the end. for now my plan was to get the back-end set up  
+I decided that web-sockets were a better idea to use to connect my back-end over API's, I would still use them, but the primairy connection is web sockets. The reason being, web-sockets are something different than api's so I think this semester would be the perfect opportunity to test them out.
+Another being that I'm planning on creating a visual model on my front-end (something like an asteroid rotating), this means that it requires a constant stream of data, aka it has to be continously updated. 
+
+
 
