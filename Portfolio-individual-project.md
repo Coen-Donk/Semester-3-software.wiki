@@ -11,13 +11,14 @@ For my individual project I wanted to make use of the NASA Api's to display data
 
 At the start I had a lot of ideas in my head of how to start out but began with writing up documentation, as I automatically assumed I had to make analysis and design documents again. However the second day I descoverd that, I didn't. Well I didn't have to make documentation unless I thought that I would be useful. That's why I only decided to make some basic user stories and put them on my github, 
 
-(https://github.com/users/Coen-Donk/projects/1)
+Here you can find a list of my user stories:https://github.com/users/Coen-Donk/projects/1
+NOTE: THESE USER STORIES MIGHT BE CHANGED THROUGHOUT THE SEMESTER!
 
  so that I could immediately start with experimenting with my code.
 
 I began work on a front-end as well as experimenting with the nasa API's, which thankfully went quite well. While working on the front-end I already had ideas about how I could potentially connect the front-end to the back-end while keeping loose coppeling in mind. After some searching I discovered something called web-sockets (which I would use in java). 
 
-LINK TO THE WEB-SOCKETS RESEARCH REPORT HERE
+Here you can find my research report: https://github.com/Coen-Donk/Semester-3-software/wiki/Research-Report-Web-sockets-compared-to-API's
 
 Through the vacation I worked diligently to get the back-end connected to the front end through the web sockets, which ended up working in the end. for now my plan was to get the back-end set up  
 
