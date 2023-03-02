@@ -23,5 +23,6 @@ Here you can find my research report: https://github.com/Coen-Donk/Semester-3-so
 I decided that web-sockets were a better idea to use to connect my back-end over API's, I would still use them, but the primairy connection is web sockets. The reason being, web-sockets are something different than api's so I think this semester would be the perfect opportunity to test them out.
 Another being that I'm planning on creating a visual model on my front-end (something like an asteroid rotating), this means that it requires a constant stream of data, aka it has to be continously updated. 
 
-
+You can see a basic overview of my connection plan here: 
+https://github.com/Coen-Donk/Semester-3-software/blob/Development/Diagrams/One%20pager%20set-up%20IP.PNG
 
