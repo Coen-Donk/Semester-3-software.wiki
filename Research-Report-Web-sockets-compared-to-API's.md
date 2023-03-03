@@ -108,10 +108,15 @@ When an API receives a requst it processes the request according to the paramete
 
 - API's introduce new security concerns if they are not properly secured and authenticated, potentially exposing sensitive data to uunauthorized users.
 
-Reliance on third-party providers: API's can be used eventhough they are hosted by a third-party, this means that any essues in performance, availability or functionality is outside of your control. 
+- Reliance on third-party providers: API's can be used eventhough they are hosted by a third-party, this means that any essues in performance, 
+availability or functionality is outside of your control. 
 
-Versioning: API's need to be versioned properly to maintain both backward compatibility for existing applications and adding new features to new applications.
+- Versioning: API's need to be versioned properly to maintain both backward compatibility for existing applications and adding new features to new applications.
 
+
+### How does it compare to other communication protocols?
+
+🚧[Might require experimentation, is still a work in progress]🚧
 
 ***
 
