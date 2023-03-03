@@ -15,23 +15,26 @@ How do the performance and usability of Web Sockets and APIs compare in real-tim
 
 ### sub questions:
 
-1. What is a Web socket?
+1. What is a Web socket? (Literature Study, Library)
 * How does it work?
 * What are the advantages and disadvantages of using Web Sockets for data transfer?
 * How does it compare to other communication protocols?
 
-2. What is an API?
+2. What is an API? (Literature Study, Library)
 * How does it work?
 * What are the advantages and disadvantages of using API for data transfer?
 * How does it compare to other communication protocols?
 
-3. What are some real-world applications of Web Sockets and API's?
+3. What are some real-world applications of Web Sockets and API's? (Literature Study, Library)
 * How are they used in different industries and contexts?
 
-4. How can we measure the performance of Web Sockets and API's?
+4. How can we measure the performance of Web Sockets and API's? (Literature Study, Library) 
 * What are relevent metrics for measuring performance?
 * What are the limitations of performance testing?
 
+5. Results.
+
+6. Discussion. 
 
 ***
 the questions below were andwered and structured based on the Development Oriented Triangulation Framework. This method aims to help structure the topics in research and communicate about.
