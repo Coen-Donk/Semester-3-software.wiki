@@ -62,6 +62,7 @@ Once the connection is established, messages can be send and received by both th
 
 - Real-time updates: Web sockets allow real time updates to be pushed to the client without the need for the client to make repeated requests to the server. Typically clients have to send repeated requests at regular intervals (such as every few seconds) to check for updates, even when there's no updates. 
 
+- Faster Updates: Using websockets, one can send and receive data immediately faster than HTTP. Moreover they are faster than AJAX.
 
 #### Disadvantages
  
@@ -126,3 +127,41 @@ Versioning: API's need to be versioned properly to maintain both backward compat
 4. logistics: Web Sockets are used in logistics to provide real-time updates of inventory levels and other product information. 
 
 #### API real-life applications
+
+1. Social media: Meta, Twitter, Instagram use REST APIs to allow developers to access their services and create new applications. 
+2. NASA API: Nasa uses REST and Soap API's to provide data about different objects or subjects for developers to use.
+3. Financial services: API's are often used in the financial industry to access and manage customer data, process transactions, etc.
+4. WebShops: API's are often used in webshops to provide product information, manage orders, process payments etc.
+
+## 4. How can we measure the performance of Web Sockets and API's?
+
+#### What are relevent metrics for measuring performance?
+
+An important thing to once again mention, Web Sockets and API's are both different communication protocols that are used in different situations. 
+Therefor it's better to use the data from these tests to differentiate between different types of Web Sockets or API's. Nonetheless the following metrics are things that are useful to measure to measure the performance of both Web Sockets and APIs:
+
+1. Latency: The time it takes for a request to be sent and received.
+2. Throughput: amount of data that can be transmitted over the Web Socket or API in a given amount of time.
+3. Response time: The time it takes for the Web SOcket or API to respond to a request.
+4. Security: The level of security provided by the Web Socket or API, including the use of encryption and authentication mechanisms. 
+5. Scalability: The ability of the Web Socket or API to handle increased traffic and load, and to scale up or down as needed. 
+
+* What are the limitations of performance testing?
+
+There are several limitations to the performance testing, with a major one being the Scalability. It's difficult to simulate a large number of users and request in a test environment, all at the same time. Other limitations include 
+
+- Test data 
+- Network Latency
+
+# Sources
+
+Wikipedia 1 june 2022. WebSocket. Retrieved February 28 2023, from https://nl.wikipedia.org/wiki/WebSocket.
+
+Wikipedia 19 june 2021. Duplex (telecommunications). Retrieved February 28 2023, from https://en.wikipedia.org/wiki/Duplex_(telecommunications).
+
+Pubnub (unknown date). What are Websockets?. Retrieved march 1 2023, from https://www.pubnub.com/guides/what-are-websockets-and-when-should-you-use-them/.
+
+Michael Pautov 15 October 2021. Pros and Cons of WebSockets and EventSource, Retrieved February 28 2023, from https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource.
+
+Wikipedia 28 february 2023. API. Retrieved march 1 2023, from https://en.wikipedia.org/wiki/API.
+
