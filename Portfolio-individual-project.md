@@ -26,3 +26,11 @@ Another being that I'm planning on creating a visual model on my front-end (some
 You can see a basic overview of my connection plan here: 
 https://github.com/Coen-Donk/Semester-3-software/blob/Development/Diagrams/One%20pager%20set-up%20IP.PNG
 
+Since I already had a stand-alone front-end that works, I decided to host that one seperately. This way I can already make a beginning on the CI/CD integration, which is also one of my learning outcomes.
+
+The link to my website is: https://vue-space-lb8g42a1u-coendonk.vercel.app/
+NOTE: THIS LINK MAY CHANGE!
+
+A link to my workflows with my CI integration: https://github.com/Coen-Donk/Vue-Space-App/actions
+
+
