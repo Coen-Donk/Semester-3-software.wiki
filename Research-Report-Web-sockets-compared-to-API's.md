@@ -154,7 +154,7 @@ Therefor it's better to use the data from these tests to differentiate between d
 4. Security: The level of security provided by the Web Socket or API, including the use of encryption and authentication mechanisms. 
 5. Scalability: The ability of the Web Socket or API to handle increased traffic and load, and to scale up or down as needed. 
 
-* What are the limitations of performance testing?
+### What are the limitations of performance testing?
 
 There are several limitations to the performance testing, with a major one being the Scalability. It's difficult to simulate a large number of users and request in a test environment, all at the same time. Other limitations include 
 
