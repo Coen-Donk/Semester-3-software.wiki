@@ -1,7 +1,7 @@
-Welcome to my portfolio for semester 3 software! 
+Welcome to my portfolio for semester 3 software! This is page will have all content related to the Individual project.
+
 Note, around the end of this semester this portfolio will be moved to a website format, it's content will remain the same but the content will be removed from github.
 
-# individual project
 
 ## idea
 
