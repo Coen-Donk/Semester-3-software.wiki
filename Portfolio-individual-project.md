@@ -9,12 +9,10 @@ For my individual project I wanted to make use of the NASA Api's to display data
 
 ### First steps
 
-At the start I had a lot of ideas in my head of how to start out but began with writing up documentation, as I automatically assumed I had to make analysis and design documents again. However the second day I descoverd that, I didn't. Well I didn't have to make documentation unless I thought that I would be useful. That's why I only decided to make some basic user stories and put them on my github, 
+At the start I had a lot of ideas in my head of how to start out but began with writing up documentation, as I automatically assumed I had to make analysis and design documents again. However the second day I descoverd that, I didn't. Well I didn't have to make documentation unless I thought that I would be useful. That's why I only decided to make some basic user stories and put them on my github for now, and start coding straight a way to get a better understanding of what I was dealing with.  
 
 Here you can find a list of my user stories:https://github.com/users/Coen-Donk/projects/1
 NOTE: THESE USER STORIES MIGHT BE CHANGED THROUGHOUT THE SEMESTER!
-
- so that I could immediately start with experimenting with my code.
 
 I began work on a front-end as well as experimenting with the nasa API's, which thankfully went quite well. While working on the front-end I already had ideas about how I could potentially connect the front-end to the back-end while keeping loose coppeling in mind. After some searching I discovered something called web-sockets (which I would use in java). 
 
@@ -33,4 +31,15 @@ NOTE: THIS LINK MAY CHANGE!
 
 A link to my workflows with my CI integration: https://github.com/Coen-Donk/Vue-Space-App/actions
 
+As I was working with the front-end I noticed a bit of frustration with the css. It wasn't difficult but just annoying to work with and set up for the way I want to use it, as well as time expensive. I received feedback that I should consider using the bootstrap for my vue application to set up my front-end quicker and prettier, albeit more basic. I could expand on the feature that I want to look better if I wish however. 
+
+Upon attempting to install bootstrap-vue (the vue.js variant of bootstrap) I encountered a bit of trouble that cost me quite a lot of time to fix. I then decided to switch to Vuetify, a bootstrap alternative (though not the same) so that I could once again get a better and quicker start on my front-end. 
+
+Before starting on this I overheard something about ORM functionality being necessary this semester. To prove that I could use it and understand it, I decided to build this in a seperate prototype instead of in my main application to avoid confusion and spaghetti code of my experimentation inside the main project. 
+
+### ORM 
+
+ORM stands for Object-Relational Mapping. It's a technique that allows a programmer to interact with the database using objects instead of hard coding it. With ORM tables are defined by the classes you write, and then you use said classes to read and write data to the database. The ORM handles the low-level database code and the conversion from objects to the tables in your database. Another advantage is that ORM can be used to different types of databases e.g. MySql, MySqlite and MSSql. For my prototype to prove it I decided to use MySqlite as it's a server-less database and is self-contained. 
+
+Link to ORM deliverables: [LINK PENDING]
 
