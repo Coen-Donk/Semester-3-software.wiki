@@ -43,3 +43,6 @@ ORM stands for Object-Relational Mapping. It's a technique that allows a program
 
 Link to ORM deliverables: [LINK PENDING]
 
+To better show how my application would work and how it would look like in a perfect scenario, I designed some architectural diagrams and wireframes. This is both for myself as it gives me a better picture of what I'm working towards and how things would work, and it gives my stakeholders (the teachers) a better understanding what I'm working on. 
+
+Diagrams: [Links pending]
