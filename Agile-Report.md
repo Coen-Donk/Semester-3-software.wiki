@@ -58,6 +58,18 @@ Another important practice of XP is pair programming. In pair programming, two d
 
 
 ***
+### Sources
+
+Source: https://www.atlassian.com/agile/kanban
+Author: DAN RADIGAN
+
+Source: https://www.ntaskmanager.com/blog/extreme-programming-in-agile-a-practical-guide-for-project-managers-and-ntaskers/
+Author: Fred Wilson
+
+Source: https://www.atlassian.com/agile/scrum
+Auther Claire Drumond
+
+***
 # Agile framework Choice
 
 For the Group projects we are using the Scrum methodology on both the request of the clients, School and in discussion with our team as it's the methodology we're most familiar with. For my IP I have used something similar to Scrum but I haven't really followed through with it. However out of the three I've researched here I find the Extreme Programming methodology the best suiting for my project. 
