@@ -55,3 +55,11 @@ XP emphasizes the importance of continuous planning and feedback from customers,
 One of the key practices of XP is test-driven development (TDD). In TDD, tests are written before code is written, and the code is written to pass those tests. This approach helps to ensure that the code meets the requirements and is of high quality. TDD also helps to reduce the time and cost of testing, since the tests are automated and can be run quickly and easily.
 
 Another important practice of XP is pair programming. In pair programming, two developers work together on a single task, with one person writing code and the other person reviewing and providing feedback. Pair programming helps to improve code quality, share knowledge, and reduce the risk of errors. It also helps to promote collaboration and communication within the team.
+
+
+***
+# Agile framework Choice
+
+For the Group projects we are using the Scrum methodology on both the request of the clients, School and in discussion with our team as it's the methodology we're most familiar with. For my IP I have used something similar to Scrum but I haven't really followed through with it. However out of the three I've researched here I find the Extreme Programming methodology the best suiting for my project. 
+
+As I'm only a single person working on the individual project and I want to set certain standards while also experiment with different technologies, I think it's best I write tests for my project which the project has to pass before it can be set as done. I'm planning to write examples and experiment with this technology in a different project, as to not clutter my individual project with unfinished tests or experiments and thus reduce the quality of the code and make it harder for me to understand what I'm working with. The link to said project will be pasted here.
