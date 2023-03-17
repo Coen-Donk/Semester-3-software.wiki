@@ -39,7 +39,7 @@ Before starting on this I overheard something about ORM functionality being nece
 
 ### ORM 
 
-ORM stands for Object-Relational Mapping. It's a technique that allows a programmer to interact with the database using objects instead of hard coding it. With ORM tables are defined by the classes you write, and then you use said classes to read and write data to the database. The ORM handles the low-level database code and the conversion from objects to the tables in your database. Another advantage is that ORM can be used to different types of databases e.g. MySql, MySqlite and MSSql. For my prototype to prove it I decided to use MySqlite as it's a server-less database and is self-contained. 
+ORM stands for Object-Relational Mapping. It's a technique that allows a programmer to interact with data using objects instead of hard coding it. With ORM tables are defined by the classes you write, and then you use said classes to read and write data to, for example, the database. The ORM handles the low-level database code and the conversion from objects to the tables in your database. Another advantage is that ORM can be used to different types of databases e.g. MySql, MySqlite and MSSql as ORM handles the translation from object to data and visa versa. For my prototype to prove it I decided to use MySqlite as it's a server-less database and is self-contained. 
 
 Link to ORM deliverables: [LINK PENDING]
 
