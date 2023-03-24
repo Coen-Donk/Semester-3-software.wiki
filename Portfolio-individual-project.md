@@ -41,7 +41,7 @@ Before starting on this I overheard something about ORM functionality being nece
 
 ORM stands for Object-Relational Mapping. It's a technique that allows a programmer to interact with data using objects instead of hard coding it. With ORM tables are defined by the classes you write, and then you use said classes to read and write data to, for example, the database. The ORM handles the low-level database code and the conversion from objects to the tables in your database. Another advantage is that ORM can be used to different types of databases e.g. MySql, MySqlite and MSSql as ORM handles the translation from object to data and visa versa. For my prototype to prove it I decided to use MySqlite as it's a server-less database and is self-contained. 
 
-Link to ORM deliverables: [LINK PENDING]
+Link to ORM deliverables: [E](https://github.com/Coen-Donk/Semester-3-software/tree/Development/Practice%20Projects/ORM/ORM%20Console)
 
 To better show how my application would work and how it would look like in a perfect scenario, I designed some architectural diagrams and wireframes. This is both for myself as it gives me a better picture of what I'm working towards and how things would work, and it gives my stakeholders (the teachers) a better understanding what I'm working on. 
 
