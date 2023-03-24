@@ -18,3 +18,16 @@ This went well, as we managed to set up the Front-end on Vercel, and a back-end 
 
 I thought that if we only put dummy data on the live database, but the actual (constantly changing and updating) data will be hosted locally. This way we can show the application working with data, but we won't risk it being too much for the database to handle.
 
+### Sprint 1
+
+After a refinement session we received from the client the question to finish up the Front-end environment, back-end environment, database environment and set up a google login. This didn't have to look good, just that it worked. 
+
+As we already had most tasks (aside from the google login) finished, but had only 1 and half days left, our group decided it would be best to put me and jaimy on the google login and let the others focus on other tasks (In specific Tim and Ard were planning on making a UI Sketch and Marijn and Burak would finish setting up the environments) The login function wasn't super difficult, however to keep it secure I wanted to also set up a demo back-end so that I wouldn't convert a JWT-token inside the front-end. 
+
+### Ending of Sprint 1
+
+Before I could finish this (as I had to switch over to my individual project), it was already time for the project delivery. The project delivery sadly didn't go as well as we had hoped as we didn't have all tasks finished, and we made a UI sketch that the client didn't ask for and wasn't informed of. After the presentation we discussed with our client what we should do for the next sprint and came to the conclusion that we should finish the following: Finish google-login (was almost complete), Allow the user to create a new match, and let the user update the live score. 
+
+### Sprint 2
+
+For the login function I only had to connect the back-end and the front-end now. I looked a bit into extra security, as I was now sending over the JWT-token in an API-link which could allow for people to steal information. However due to time-constraints and other user stories having to get finished as well, I decided to finish this another time.
