@@ -69,4 +69,4 @@ Unit-testing Web Socket: https://github.com/Coen-Donk/Semester-3-software/tree/D
 
 UI-Testing: [Link Pending]
 
-Code analysis: [Link Pending]
+Code analysis: ![](https://github.com/Coen-Donk/Semester-3-software/blob/Development/Documentation/Images/Code%20Analysis%20Snippet%201.PNG)
