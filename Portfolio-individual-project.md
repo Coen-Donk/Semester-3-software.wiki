@@ -63,7 +63,7 @@ NOTE: I consider my tasks/user stories finished when they match the DoD (Definit
 Thanks to this Re-structure of my planning I noticed that I did in fact have multiple things close to finished, and could even begin testing back-end items! 
 And since I already want to make a start on this learning outcome I decided to get started with this right-away to ensure that everything works correctly and that the software quality is up to date.
 
-NOTE: For the code analysis I'm using the OWASP Standards, but in the future I'm planning to look into making one myself.
+NOTE: For the code analysis I'm using the SonarLint standards (Provided by SonarSource), but in the future I'm planning to look into making one myself.
 
 Unit-testing Web Socket: https://github.com/Coen-Donk/Semester-3-software/tree/Development/Official-Projects/Web-Socket%20back-end/Web-Socket%20back-end/src/test/java
 
