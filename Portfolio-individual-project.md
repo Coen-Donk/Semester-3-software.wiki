@@ -46,3 +46,27 @@ The ORM console (My prototype) [Can be viewed here](https://github.com/Coen-Donk
 To better show how my application would work and how it would look like in a perfect scenario, I designed some architectural diagrams and wireframes. This is both for myself as it gives me a better picture of what I'm working towards and how things would work, and it gives my stakeholders (the teachers) a better understanding what I'm working on. 
 
 Diagrams: [Links pending]
+
+
+## Re-structure 
+
+in the beginning of this semester I designed user stories using the project tab on github (on advise from the teacher), however the user stories that I designed weren't optimal, didn't have any tasks and didn't really reflect the agile part. Because the user stories didn't have any tasks I constantly felt as if I was lagging behind and not doing enough for school, so I decided to completely re-design my planning on Trello, an app I'm more familiar with. 
+
+Link to trello here: https://trello.com/invite/semester3software/ATTIa346bef7f44f2fa5e0a3b1a093efc731C29D0912
+
+For now I've decided to stick with one Epic, to keep a more organized overview for myself, as well as not provide the user stories that are in the back-log tasks. 
+
+NOTE: I consider my tasks/user stories finished when they match the DoD (Definition of done) Criterea, these can be viewed inside the Definitions row.
+
+### Testing
+
+Thanks to this Re-structure of my planning I noticed that I did in fact have multiple things close to finished, and could even begin testing back-end items! 
+And since I already want to make a start on this learning outcome I decided to get started with this right-away to ensure that everything works correctly and that the software quality is up to date.
+
+NOTE: For the code analysis I'm using the OWASP Standards, but in the future I'm planning to look into making one myself.
+
+Unit-testing Web Socket: https://github.com/Coen-Donk/Semester-3-software/tree/Development/Official-Projects/Web-Socket%20back-end/Web-Socket%20back-end/src/test/java
+
+UI-Testing: [Link Pending]
+
+Code analysis: [Link Pending]
