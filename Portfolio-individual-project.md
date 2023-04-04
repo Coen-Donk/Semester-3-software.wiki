@@ -67,6 +67,7 @@ NOTE: For the code analysis I'm using the SonarLint standards (Provided by Sonar
 
 Unit-testing Web Socket: https://github.com/Coen-Donk/Semester-3-software/tree/Development/Official-Projects/Web-Socket%20back-end/Web-Socket%20back-end/src/test/java
 
-UI-Testing: [Link Pending]
+UI-Testing: (https://github.com/Coen-Donk/Vue-Space-App/blob/Development/cypress/e2e/integration/ButtonTest.cy.js)
+Right now it's just a button test, however I am planning to add more UI test in the future. 
 
 Code analysis: ![](https://github.com/Coen-Donk/Semester-3-software/blob/Development/Documentation/Images/Code%20Analysis%20Snippet%201.PNG)
