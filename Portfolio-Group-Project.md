@@ -36,4 +36,10 @@ For this sprint I would start working on the Live Point system, which I already 
 
 however before we began working on our tasks seperately we overheard that we had to provide a burn-down chart at the end of this semester, which is a graph that shows the progress of work over an iteration. This wasn't too much trouble but we now had to estimate how many hours were left until we finished a certain task.
 
+![image](https://user-images.githubusercontent.com/78910701/231408787-38f0a436-25cb-483e-8b0f-441c4ce42fe7.png)
+
 The coding itself didn't take too long, however I noticed that for the mysql link, we made use of a link inside the class instead of a global link. before I made any changes to the way we use this I first asked the rest of the group what their thoughts were (so I wouldn't change their code unintentionally). After a discussion we decided that I'd create a global class that would contain the connectionstring and perhaps other variables so we wouldn't have many links all over the application that we'd have to change. 
+
+![image](https://user-images.githubusercontent.com/78910701/231408326-173ce552-c0dc-4c7b-b190-ca0b402c0d29.png)
+
+
