@@ -9,8 +9,11 @@ The objective of this report is to analyze and describe the business process rel
 Score tracking is a critical process for the Ping Pong Scoring Application project, as it involves recording and displaying the scores and games of players during a ping pong match. The score tracking process consists of the following steps:
 
 1. Match Setup: Users can plan matches in advance by selecting the players, date, time, and location of the match using the application. Once a match is planned, the system sends out notifications to the selected players.
+
 2. Match Start: On the day of the match, players open the application and navigate to the match details page. Once they are ready to start playing, they  press the "Start Match" button.
+
 3. Score Entry: During the match, each player presses a button on the application to record their score when they score a point. The application updates the score and displays the current score and game status to both players.
+
 4. Match Completion: When one player wins the match, the application displays the winner and updates their rating. The match details are saved to the user's account, which can be accessed later to view past matches and ratings.
 
 ### Analysis:
@@ -22,7 +25,9 @@ Another potential area of improvement is in the match setup step, where users ma
 To improve the score tracking process for the Ping Pong Scoring Application project, we recommend the following actions:
 
 1. Implement features to reduce errors in score entry, such as undoing score entries, requiring confirmation, or offering suggestions based on past data.
+
 2. Offer features to enhance the match setup process, such as calendar integration, location suggestions, and reminders.
+
 3. Provide clear and concise communication to users throughout the score tracking process, including notifications and updates on match progress and results.
 
 Conclusion:
