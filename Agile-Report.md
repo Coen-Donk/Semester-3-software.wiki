@@ -72,6 +72,10 @@ Auther Claire Drumond
 ***
 # Agile framework Choice
 
-For the Group projects we are using the Scrum methodology on both the request of the clients, School and in discussion with our team as it's the methodology we're most familiar with. For my IP I have used something similar to Scrum but I haven't really followed through with it. However out of the three I've researched here I find the Extreme Programming methodology the best suiting for my project. 
+For the Group projects we are using the Scrum methodology on both the request of the clients, School and in discussion with our team as it's the methodology we're most familiar with. For my IP I have used something similar to Scrum but I haven't really followed through with it. However out of the three I've researched here I find the scrum the best suiting for my project. 
 
-As I'm only a single person working on the individual project and I want to set certain standards while also experiment with different technologies, I think it's best I write tests for my project which the project has to pass before it can be set as done. I'm planning to write examples and experiment with this technology in a different project, as to not clutter my individual project with unfinished tests or experiments and thus reduce the quality of the code and make it harder for me to understand what I'm working with. The link to said project will be pasted here.
+As I'm only a single person working on the individual project and I want to set certain standards while also experiment with different technologies, I think it's best I write tests for my project which the project has to pass before it can be set as done. I'm planning to write examples and experiment with this technology in a different project, as to not clutter my individual project with unfinished tests or experiments and thus reduce the quality of the code and make it harder for me to understand what I'm working with. 
+
+https://trello.com/b/4bBnZg2C/sem-3-vue-space-app
+
+For the group project we make use of the azure dev as it provides a comprehensive set of tools for managing the entire application development life cycle, including version control, project management, build and release management, and testing tools. It also provides Agile and Scrum support that is  easy for the Stakeholders to manage.
