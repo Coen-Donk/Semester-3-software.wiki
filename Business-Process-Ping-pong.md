@@ -1,34 +1,33 @@
 Project Name: Ping Pong Scoring Application
 
-# Business Process: Score Tracking
+Business Process: Score Tracking
 
 ### Objective:
-The objective of this report is to analyze and describe the business process related to score tracking for the Ping Pong Scoring Application project.
+The objective of this report is to analyze and describe the business process related to score tracking for the Ping Pong Scoring Application project, and identify opportunities to improve the current manual process.
 
 ### Business Process Description:
-Score tracking is a critical process for the Ping Pong Scoring Application project, as it involves recording and displaying the scores and games of players during a ping pong match. The score tracking process consists of the following steps:
+The current score tracking process for the Ping Pong Scoring Application project is entirely manual, and involves the following steps:
 
-1. Match Setup: Users can plan matches in advance by selecting the players, date, time, and location of the match using the application. Once a match is planned, the system sends out notifications to the selected players.
+1. Match Setup: Matches are typically not planned in advance, and players arrange to play on an ad-hoc basis. Players may use a calendar to schedule matches, but there is no standard process in place.
 
-2. Match Start: On the day of the match, players open the application and navigate to the match details page. Once they are ready to start playing, they  press the "Start Match" button.
+2. Match Start: Players arrive at the agreed-upon location and begin playing the match.
 
-3. Score Entry: During the match, each player presses a button on the application to record their score when they score a point. The application updates the score and displays the current score and game status to both players.
+3. Score Entry: Players manually record their scores on paper or using a whiteboard, and update the score after each point. There is no automatic calculation or display of the score, and there is a risk of errors in recording.
 
-4. Match Completion: When one player wins the match, the application displays the winner and updates their rating. The match details are saved to the user's account, which can be accessed later to view past matches and ratings.
+4. Match Completion: When the match is complete, the final score is recorded and saved manually. There is no system in place to calculate a player's rating based on their performance in matches.
 
 ### Analysis:
-By analyzing the score tracking process, we can identify potential areas of improvement and opportunities to enhance the user experience. One potential area of improvement is in the score entry step, where users may make mistakes when recording scores, which can lead to confusion and disputes. To mitigate this, the application could offer features such as undoing score entries, requiring users to confirm score entries, or offering suggestions for the correct score based on past data.
 
-Another potential area of improvement is in the match setup step, where users may encounter difficulties when scheduling a match, such as conflicting schedules or difficulty finding a location to play. To improve the user experience in this step, the application could offer features such as calendar integration, location suggestions, and notifications to remind users of upcoming matches.
+By analyzing the manual score tracking process, we can identify areas of inefficiency and potential for improvement. The current process is prone to errors and can be time-consuming, especially when there are many matches being played. There is also no system in place to track player ratings, which can make it difficult to determine a player's skill level and assess their progress over time.
 
 ### Recommendations:
 To improve the score tracking process for the Ping Pong Scoring Application project, we recommend the following actions:
 
-1. Implement features to reduce errors in score entry, such as undoing score entries, requiring confirmation, or offering suggestions based on past data.
+1. Implement a digital score tracking system that allows players to record scores automatically using a mobile application. This will eliminate the need for manual scorekeeping and reduce errors.
 
-2. Offer features to enhance the match setup process, such as calendar integration, location suggestions, and reminders.
+2. Offer features to enhance the match setup process, such as a calendar integration to plan matches in advance and allow players to easily find available playing times and locations.
 
-3. Provide clear and concise communication to users throughout the score tracking process, including notifications and updates on match progress and results.
+3. Implement a rating system to track player performance over time and provide a measure of their skill level.
 
 ### Conclusion:
-In conclusion, analyzing and describing the simple business process related to score tracking for the Ping Pong Scoring Application project can help to identify potential areas of improvement and opportunities to enhance the user experience. By taking action on these recommendations, we can ensure that the project is delivering real business value and meeting the needs of stakeholders and users.
+In conclusion, by analyzing and describing the existing manual business process related to score tracking for the Ping Pong Scoring Application project, we have identified opportunities to improve the efficiency and accuracy of the process. By taking action on these recommendations, we can ensure that the project delivers real business value and meets the needs of stakeholders and users.
