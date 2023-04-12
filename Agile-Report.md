@@ -79,3 +79,7 @@ As I'm only a single person working on the individual project and I want to set 
 https://trello.com/b/4bBnZg2C/sem-3-vue-space-app
 
 For the group project we make use of the azure dev as it provides a comprehensive set of tools for managing the entire application development life cycle, including version control, project management, build and release management, and testing tools. It also provides Agile and Scrum support that is  easy for the Stakeholders to manage.
+
+Below you can see a screenshot of our azure devops during sprint 2.
+![image](https://user-images.githubusercontent.com/78910701/231410670-05b8d684-4951-4391-8db8-98706df28b74.png)
+
