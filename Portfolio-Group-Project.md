@@ -31,3 +31,9 @@ Before I could finish this (as I had to switch over to my individual project), i
 ### Sprint 2
 
 For the login function I only had to connect the back-end and the front-end now. I looked a bit into extra security, as I was now sending over the JWT-token in an API-link which could allow for people to steal information. However due to time-constraints and other user stories having to get finished as well, I decided to finish this another time.
+
+For this sprint I would start working on the Live Point system, which I already explored a bit last sprint together with Jaimy. To better manage the task, the group decided to split it up into the actual saving of the new points, as well as the updating of the points on the front-end. I was responsible for managing the updating of the points on the back-end. 
+
+however before we began working on our tasks seperately we overheard that we had to provide a burn-down chart at the end of this semester, which is a graph that shows the progress of work over an iteration. This wasn't too much trouble but we now had to estimate how many hours were left until we finished a certain task.
+
+The coding itself didn't take too long, however I noticed that for the mysql link, we made use of a link inside the class instead of a global link. before I made any changes to the way we use this I first asked the rest of the group what their thoughts were (so I wouldn't change their code unintentionally). After a discussion we decided that I'd create a global class that would contain the connectionstring and perhaps other variables so we wouldn't have many links all over the application that we'd have to change. 
