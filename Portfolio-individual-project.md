@@ -71,3 +71,17 @@ UI-Testing: (https://github.com/Coen-Donk/Vue-Space-App/blob/Development/cypress
 Right now it's just a button test, however I am planning to add more UI test in the future. 
 
 Code analysis: ![](https://github.com/Coen-Donk/Semester-3-software/blob/Development/Documentation/Images/Code%20Analysis%20Snippet%201.PNG)
+
+### First grade
+
+At this point I wanted to know where I stood in terms of my learning outcomes and what I still had to do for them, so I showed my portfolio to Jean-Paul and received feedback on it, to my surprise I had almost all of my learning outcomes on beginning, excluding two who are on Orienting (two learning outcomes were graded by samuel).
+
+I also asked feedback from samuel to figure out what I still had to do for my cultural differences and for my agile learning outcome. The agile report I had written was good enough, I just had to incorperate how we implemented it in our group project. I also had to update my culteral differences report, and for ethics I had to have a look at the GP course.
+
+For learning outcome 6, I still had a lot to do. The advice I received is that I had to show it in my group project, but I still want to make as much progress as possible in my individual project.
+
+I thus designed a wireframe to both better show this learning outcome, and help myself better understand a second page I'm planning to make for my site.
+ ![](https://github.com/Coen-Donk/Semester-3-software/blob/Development/Documentation/Images/Wireframe%20AsteroidPage.PNG)
+
+I decided to continue doing it this way after feedback from Jean-Paul. I had another design in mind where the page would switch to ther asteroid once it's clicked on, but his feedback (as a stakeholder/user) stated that he actually preferred this design I made right now.
+
