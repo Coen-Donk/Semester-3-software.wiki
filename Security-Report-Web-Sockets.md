@@ -1,19 +1,19 @@
 # Introduction 
 
-The objective of this research report is to examine the common types of DoS attacks and the strategies that organizations can use to protect themselves from these attacks. The report will utilize the Development Oriented Triangulation (DOT) framework, which emphasizes the use of multiple data sources to increase the validity and reliability of research findings. The DOT framework involves the use of three types of data sources: primary data, secondary data, and feedback from stakeholders.
+The objective of this research report is to examine the common types of DoS attacks and the strategies that can be used to protect from these attacks. The report will utilize the Development Oriented Triangulation (DOT) framework, which emphasizes the use of multiple data sources to increase the validity and reliability of research findings. The DOT framework involves the use of three types of data sources: primary data, secondary data, and feedback from stakeholders.
 
 # Research Questions & Research approach
 
 ### Main research question: 
 
-What are the common types of DoS attacks and how can organizations protect themselves from them
+What are the common types of DoS attacks and how can you protect yourself from them
 
 ### sub questions
 
 1. What are the most common types of DoS attacks, and how do they work?
-2. What are the potential consequences of a successful DoS attack, both in terms of financial impact and damage to an organization's reputation?
-3. What are some best practices for protecting against DoS attacks, such as implementing firewalls, intrusion detection systems, and load balancers?
-4. How can organizations prepare for the possibility of a DoS attack, such as by creating an incident response plan and conducting regular security audits?
+2. What are the potential consequences of a successful DoS attack?
+3. What are some practices for protecting against DoS attacks?
+4. How can you prepare for the possibility of a DoS attack, such as by creating an incident response plan and conducting regular security audits?
 5. What are some emerging trends in DoS attacks, and how are attackers adapting their tactics to bypass existing defenses?
 ***
 the questions below were answered and structured based on the Development Oriented Triangulation Framework. This method aims to help structure the topics in research and communicate about.
@@ -31,3 +31,31 @@ DoS (Denial-of-Service) attacks aim to disrupt the normal functioning of a syste
 - Distributed Denial-of-Service (DDoS) Attacks: DDoS attacks are a more sophisticated form of DoS attack that involve multiple attackers or compromised systems attacking a single target simultaneously. DDoS attacks are often carried out using botnets, which are networks of compromised computers that can be controlled remotely.
 
 To carry out a DoS attack, an attacker typically uses a range of techniques to flood the target system or network with traffic, such as sending a large number of requests from multiple sources or using spoofed IP addresses to make it difficult to trace the origin of the attack. The aim of the attacker is to consume the resources of the target system or network, rendering it unable to serve legitimate requests.
+
+## 2. What are the potential consequences of a successful DoS attack?
+
+A successful DoS (Denial-of-Service) attack can have several potential consequences, including:
+
+- Website Downtime: The primary goal of a DoS attack is to overwhelm a website's server with traffic, rendering it unavailable to legitimate users. This results in website downtime, which can last from a few minutes to several hours or days.
+
+- Lost Revenue: Downtime caused by a DoS attack can result in lost revenue, especially for e-commerce websites that rely on their online presence to generate sales. If the website is down for an extended period, customers may take their business elsewhere.
+
+- Damaged Reputation: A successful DoS attack can damage a website's reputation by making it appear unreliable and untrustworthy. This can result in a loss of customers and negative publicity.
+
+## 3. What are some practices for protecting against DoS attacks?
+
+There are several best practices to protect against DoS attacks:
+
+Implement Firewall and Load Balancers: Firewalls and load balancers can help protect against DoS attacks by filtering incoming traffic and distributing it across multiple servers.
+
+Monitor Network Traffic: Monitoring network traffic can help identify abnormal traffic patterns that may indicate a DoS attack. you should use tools such as intrusion detection systems (IDS) and intrusion prevention systems (IPS) to monitor network traffic.
+
+Use Content Delivery Networks (CDNs): A CDN is a network of servers that helps distribute content across the internet. By using a CDN, you can distribute the load of incoming traffic across multiple servers, making it more difficult for a DoS attack to overwhelm a single server.
+
+Implement Rate Limiting: Rate limiting can help prevent a DoS attack by limiting the amount of traffic that can be sent to a server. This can help prevent a server from becoming overwhelmed by a sudden surge in traffic.
+
+Conduct Penetration Testing: Penetration testing can help identify vulnerabilities in your systems that may be exploited by a DoS attack. This can help you proactively address potential vulnerabilities before an attack occurs.
+
+Have an Incident Response Plan: Having an incident response plan in place can help minimize the impact of a DoS attack if one occurs. The plan should include steps for detecting and mitigating the attack, as well as communicating with customers and stakeholders.
+
+By following these best practices, the risk of falling victim to a DoS attack can be reduced and the impact can be minimized if an attack does occur.
