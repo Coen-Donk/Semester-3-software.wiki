@@ -31,3 +31,11 @@ To improve the score tracking process for the Ping Pong Scoring Application proj
 
 ### Conclusion:
 In conclusion, by analyzing and describing the existing manual business process related to score tracking for the Ping Pong Scoring Application project, we have identified opportunities to improve the efficiency and accuracy of the process. By taking action on these recommendations, we can ensure that the project delivers real business value and meets the needs of stakeholders and users.
+
+
+***
+
+Below you can find an image of the Business process for starting a match. 
+
+![image](https://user-images.githubusercontent.com/78910701/232809983-4fe4a8a6-c8da-474b-a486-9dabc5413569.png)
+
