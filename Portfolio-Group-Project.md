@@ -42,4 +42,10 @@ The coding itself didn't take too long, however I noticed that for the mysql lin
 
 ![image](https://user-images.githubusercontent.com/78910701/231408326-173ce552-c0dc-4c7b-b190-ca0b402c0d29.png)
 
+### Ending of sprint 2
 
+For the project delivery of sprint 2, I initially didn't have much faith in our delivery. We didn't have any user stories (aside from the log in user story) completely finished. We thus designed the presentation with putting the focus on the fact that we we're quite far with the user stories, just didn't have them finished. 
+
+Surprising the feedback was quite positive, as Kaj stated that it's normal for the group to not have a good estimate of how many story points they can handle each sprint.
+
+On our deliverable of what we could show, Kaj didn't agree with our design of having static buttons at the top of the page, and instead suggested that we'd use the hamburger design pattern to make it easier for a user to navigate throughout the application. We also received the advise to devise tests for each user story, to ensure that anything that got shown was thoroughly tested and in qood quality. 
