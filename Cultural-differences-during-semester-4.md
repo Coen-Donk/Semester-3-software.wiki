@@ -4,7 +4,7 @@ In this report, I will reflect on the cultural differences that were present in 
 
 #### Cultural Dimensions Theory:
 
-To better understand the cultural differences in the team, I will use Hofstede's Cultural Dimensions Theory. This theory identifies six cultural dimensions that can be used to compare different cultures: Power Distance, Individualism vs. Collectivism, Masculinity vs. Femininity, Uncertainty Avoidance, Long-Term vs. Short-Term Orientation, and Indulgence vs. Restraint. By examining how the team members differ in these dimensions, we can gain insights into how their cultural backgrounds influenced their behavior and ideas.
+To better understand the cultural differences in the team, I applied Hofstede's Cultural Dimensions Theory. For instance, I observed that Kal was very focused on achieving the project's goals, which is consistent with Bulgaria's high score in Masculinity. Giovanna, on the other hand, had a more holistic approach and considered how the software solution would impact the social environment, which aligns with Brazil's higher score in Indulgence. Noah showed a preference for clear communication and structure, which is typical of France's lower score in Uncertainty Avoidance. By examining how the team members differ in these dimensions, we were able to gain insights into how their cultural backgrounds influenced their behavior and ideas.
 
 ### Impact on Idea Generation: 
 
