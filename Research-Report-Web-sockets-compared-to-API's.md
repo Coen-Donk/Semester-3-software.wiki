@@ -11,7 +11,7 @@ This report will include a summary of the findings and interpretation of the res
 
 ### Main research question: 
 
-How do the performance and usability of Web Sockets and APIs compare in real-time data transfer scenarios?
+In the context of my project, how does the performance and usability of Web Sockets and APIs compare for real-time data transfer of NEO data from the NASA API?
 
 ### sub questions:
 
@@ -171,7 +171,9 @@ There are several limitations to the performance testing, with a major one being
 
 ## 6. Conclusion
 
-As per the research conducted on Web Sockets and APIs for real-time data transfer, it can be concluded that Web Sockets have a clear advantage in terms of performance and usability when compared to APIs. Web Sockets offer low latency, bi-directional communication, reduced overhead with connections, real-time updates, and faster updates, making them ideal for real-time data transfer. However, Web Sockets may not be compatible with older web browsers, can cause server overhead and introduce new security concerns such as cross-site scripting (XSS) and denial of service (DoS) attacks. On the other hand, APIs have a wider range of applications and are easier to implement but lack the real-time capabilities of Web Sockets. The study also highlighted the importance of selecting relevant metrics for measuring the performance of these technologies and the limitations of performance testing. The research approach used was a literature study, which involved gathering information from various sources, including websites and published articles, to triangulate and validate the findings.
+Based on the research conducted, in the context of the project, Web Sockets have been found to be the preferred choice for real-time data transfer of NEO data from the NASA API. This is because Web Sockets offer low latency, bi-directional communication, reduced overhead with connections, and consistent real-time updates, which are necessary for displaying the 3D model of an asteroid on the website. While APIs have a wider range of applications and are easier to implement, they lack the real-time capabilities of Web Sockets. However, it is important to consider the compatibility of Web Sockets with older web browsers and the potential security concerns such as cross-site scripting (XSS) and denial of service (DoS) attacks.
+
+In conclusion, for this project, the choice between Web Sockets and APIs is clear: Web Sockets are the superior choice for real-time data transfer of NEO data from the NASA API due to their performance and usability. Nonetheless, it is crucial to consider the limitations and potential security issues while implementing Web Sockets. Further research into security concerns with Web Sockets is necessary to ensure that they are used safely and securely. Furthermore, selecting relevant metrics for measuring the performance of these technologies is crucial for accurately evaluating their effectiveness. Overall, the research findings provide valuable insights for making informed decisions when selecting technologies for real-time data transfer.
 
 # References:
 
