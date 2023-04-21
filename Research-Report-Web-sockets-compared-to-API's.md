@@ -80,7 +80,7 @@ Once the connection is established, messages can be send and received by both th
 
 - Server overhead: The persistent connection has a down-side, since the connection is kept continiously it puts additional strain on the server which can impact performance.
 
-- Complexity: Web sockets are more complex than traditional HTTP requests, requiring aditional knowledge and resources.[<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html) [<sup>3</sup}(https://stackoverflow.com/questions/6224771/disadvantages-of-websockets)
+- Complexity: Web sockets are more complex than traditional HTTP requests, requiring aditional knowledge and resources.[<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html) [<sup>3</sup](https://stackoverflow.com/questions/6224771/disadvantages-of-websockets)
 
 ### How does it compare to other communication protocols?
 
