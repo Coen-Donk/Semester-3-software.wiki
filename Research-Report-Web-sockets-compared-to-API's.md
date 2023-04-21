@@ -47,7 +47,7 @@ The approach is to gather information from different sources, websites and artic
 Web Sockets allow for real time communication between a client and server over a single persistent, bi-directional connection. 
 
 
-This means that Web Sockets make only one connection between the client and the server which stays open until either the client or the server decides to close it, and allows for both the client and the server to both receive and send data at any time.[<sub>1</sub>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource)[2](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html)
+This means that Web Sockets make only one connection between the client and the server which stays open until either the client or the server decides to close it, and allows for both the client and the server to both receive and send data at any time.[<sup>1</sup>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource)[2](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html)
 In contrast to traditional HTTP requests, which are unidirectional meaning that the client sends a request and the server sends a response, but the server can't initiate communication with the client without a new request being made. This type of connection allos for continue data transfer between the client and the server.
 
 The connection is established through a handshake process between the client and server.
