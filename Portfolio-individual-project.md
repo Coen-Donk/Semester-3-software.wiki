@@ -85,3 +85,8 @@ I thus designed a wireframe to both better show this learning outcome, and help 
 
 I decided to continue doing it this way after feedback from Jean-Paul. I had another design in mind where the page would switch to ther asteroid once it's clicked on, but his feedback (as a stakeholder/user) stated that he actually preferred this design I made right now.
 
+### Prototyping 
+
+After questions on the learning outcomes, I discovered that I have to put more mind to user experience testing and usability testing. To better show this learning outcome, I decided to expand on the wire frame I made previously and create a prototype from it (Adding the home-page to it as well). I'm planning to use this to perform user testing with teachers and other users as well as usability testing.  
+
+![image](https://user-images.githubusercontent.com/78910701/233576076-9af167f6-b1e0-48ef-806b-75137275b0ec.png)
