@@ -171,6 +171,8 @@ There are several limitations to the performance testing, with a major one being
 
 ## 6. Conclusion
 
+As per the research conducted on Web Sockets and APIs for real-time data transfer, it can be concluded that Web Sockets have a clear advantage in terms of performance and usability when compared to APIs. Web Sockets offer low latency, bi-directional communication, reduced overhead with connections, real-time updates, and faster updates, making them ideal for real-time data transfer. However, Web Sockets may not be compatible with older web browsers, can cause server overhead and introduce new security concerns such as cross-site scripting (XSS) and denial of service (DoS) attacks. On the other hand, APIs have a wider range of applications and are easier to implement but lack the real-time capabilities of Web Sockets. The study also highlighted the importance of selecting relevant metrics for measuring the performance of these technologies and the limitations of performance testing. The research approach used was a literature study, which involved gathering information from various sources, including websites and published articles, to triangulate and validate the findings.
+
 # References:
 
 Wikipedia 1 june 2022. WebSocket. Retrieved February 28 2023, from https://nl.wikipedia.org/wiki/WebSocket.
