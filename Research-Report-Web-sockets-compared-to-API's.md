@@ -1,10 +1,10 @@
 # introduction
 
-Real-time data transfer is a critical aspect of modern web development. The ability to transmit and receive data in real-time is essential for a wide range of applications, from social media platforms to online gaming, financial trading, and more. Two popular methods for real-time data transfer are Web Sockets and APIs. However, it is unclear which method is more effective in terms of performance and usability.
+Real-time data transfer is a critical aspect of modern web development. The ability to transmit and receive data in real-time is essential for a wide range of applications, from social media platforms to online gaming, financial trading, and more. In my individual project, I am currently working on a website that displays NEO data from the NASA API. In the future, I plan to add a 3D model of an asteroid to the web page to help users visualize it. Having previously worked with an API, I am interested in exploring new technologies for real-time data transfer. Two popular methods for real-time data transfer are Web Sockets and APIs. However, it is unclear which method is more effective in terms of performance and usability for real-time data transfer of NEO data from the NASA API.
 
-The aim of this research report is to answer the question: "How do the performance and usability of Web Sockets and APIs compare in real-time data transfer scenarios?" 
+Therefore, the head question of this research report is: "In the context of my project, how does the performance and usability of Web Sockets and APIs compare for real-time data transfer of NEO data from the NASA API?" The sub-questions for this research report will focus on exploring the technical aspects of Web Sockets and APIs, their advantages and disadvantages for data transfer, their real-world applications, and the relevant metrics for measuring their performance.
 
-This report will include the summary of the findings and interpation of the results.
+This report will include a summary of the findings and interpretation of the results. Additionally, the report will clearly establish the connection between the research question and my individual project, provide proper citation for all sources, and present a clear conclusion.
 
 ***
 # Research Questions & Research approach
