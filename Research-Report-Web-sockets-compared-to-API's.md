@@ -34,7 +34,7 @@ How do the performance and usability of Web Sockets and APIs compare in real-tim
 
 5. Results.
 
-6. Discussion. 
+6. Conclusion. 
 
 To answer the questions I mentioned previously, I used a literature study approach, which is one of the methods in the Development Oriented Triangulation framework. This involved gathering information from various sources, including websites and published articles, to triangulate and validate my findings. By exploring multiple perspectives, I aimed to gain a comprehensive understanding of the topic.
 
@@ -168,6 +168,8 @@ There are several limitations to the performance testing, with a major one being
 - Network Latency
 - Real-world Variability
 
+
+## 6. Conclusion
 
 # References:
 
