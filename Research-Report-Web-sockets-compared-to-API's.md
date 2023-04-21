@@ -137,17 +137,16 @@ availability or functionality is outside of your control.
 
 #### Web Sockets real-life applications 
 
-1. Gaming: Web Sockets are used in online gaming to provide real-time updates and communication between players.
+1. Gaming: Web Sockets are used in online gaming to provide real-time updates and communication between players. [<sup>5</sup>](https://stackoverflow.blog/2019/12/18/websockets-for-fun-and-profit/)
 2. Finance: Web Sockets are used in finance as well for real-time updates of stock prices, currency rates etc.
-3. Social media: Web Sockets are used in social media in for example messaging services, so that messages are sent in real-time.
-4. logistics: Web Sockets are used in logistics to provide real-time updates of inventory levels and other product information. 
+3. Social media: Web Sockets are used in social media in for example messaging services, so that messages are sent in real-time. [<sup>5</sup>](https://stackoverflow.blog/2019/12/18/websockets-for-fun-and-profit/)
 
 #### API real-life applications
 
-1. Social media: Meta, Twitter, Instagram use REST APIs to allow developers to access their services and create new applications. 
-2. NASA API: Nasa uses REST and Soap API's to provide data about different objects or subjects for developers to use.
-3. Financial services: API's are often used in the financial industry to access and manage customer data, process transactions, etc.
-4. WebShops: API's are often used in webshops to provide product information, manage orders, process payments etc.
+1. Social media: Meta, Twitter, Instagram use REST APIs to allow developers to access their services and create new applications. [<sup>6</sup>](https://www.trio.dev/blog/api-examples)
+2. NASA API: Nasa uses REST and Soap API's to provide data about different objects or subjects for developers to use.[<sup>7</sup>](https://api.nasa.gov/)
+3. Financial services: API's are often used in the financial industry to access and manage customer data, process transactions, etc.[<sup>6</sup>](https://www.trio.dev/blog/api-examples)
+4. WebShops: API's are often used in webshops to provide product information, manage orders, process payments etc.[<sup>6</sup>](https://www.trio.dev/blog/api-examples)
 
 ## 4. How can we measure the performance of Web Sockets and API's?
 
@@ -158,7 +157,7 @@ Therefor it's better to use the data from these tests to differentiate between d
 
 1. Latency: The time it takes for a request to be sent and received.
 2. Throughput: amount of data that can be transmitted over the Web Socket or API in a given amount of time.
-3. Response time: The time it takes for the Web SOcket or API to respond to a request.
+3. Response time: The time it takes for the Web Socket or API to respond to a request.
 4. Security: The level of security provided by the Web Socket or API, including the use of encryption and authentication mechanisms. 
 5. Scalability: The ability of the Web Socket or API to handle increased traffic and load, and to scale up or down as needed. 
 
@@ -173,13 +172,22 @@ There are several limitations to the performance testing, with a major one being
 
 # References:
 
-[1]. Wikipedia 1 june 2022. WebSocket. Retrieved February 28 2023, from https://nl.wikipedia.org/wiki/WebSocket.
-
-Wikipedia 19 june 2021. Duplex (telecommunications). Retrieved February 28 2023, from https://en.wikipedia.org/wiki/Duplex_(telecommunications).
+Wikipedia 1 june 2022. WebSocket. Retrieved February 28 2023, from https://nl.wikipedia.org/wiki/WebSocket.
 
 Pubnub (unknown date). What are Websockets?. Retrieved march 1 2023, from https://www.pubnub.com/guides/what-are-websockets-and-when-should-you-use-them/.
 
-Michael Pautov 15 October 2021. Pros and Cons of WebSockets and EventSource, Retrieved February 28 2023, from https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource.
+[1] Michael Pautov 15 October 2021. Pros and Cons of WebSockets and EventSource, Retrieved February 28 2023, from https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource.
 
-Wikipedia 28 february 2023. API. Retrieved march 1 2023, from https://en.wikipedia.org/wiki/API.
+[2] Retrieved 21 april 2023, from https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html
 
+Wikipedia 19 june 2021. Duplex (telecommunications). Retrieved February 28 2023, from https://en.wikipedia.org/wiki/Duplex_(telecommunications).
+
+[3] Wikipedia 28 february 2023. API. Retrieved march 1 2023, from https://en.wikipedia.org/wiki/API.
+
+[4] Retrieved 21 april 2023, from https://www.ibm.com/topics/api
+
+[5] Max Pekarsky december 18 2019. Retrieved 21 april 2023 from, https://stackoverflow.blog/2019/12/18/websockets-for-fun-and-profit/.
+
+[6] Cordenne Brewster (unknown data). Retrieved 21 april 2023, from https://www.trio.dev/blog/api-examples.
+
+[7] Retrieved 21 april 2023, from https://api.nasa.gov/.
