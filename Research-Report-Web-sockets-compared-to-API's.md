@@ -37,11 +37,8 @@ How do the performance and usability of Web Sockets and APIs compare in real-tim
 6. Discussion. 
 
 ***
-To answer the following questions, I used a literature study approach, which is one of the methods in the Development Oriented Triangulation framework. This involved gathering information from various sources, including websites and published articles, to triangulate and validate my findings. By exploring multiple perspectives, I aimed to gain a comprehensive understanding of the topic.
-
 ## 1. What is a Web Socket?
-The following questions were answered with through Literature study (This technique is in the Library Strategy).
-The approach is to gather information from different sources, websites and articles published about Web Sockets.
+To answer the following questions, I used a literature study approach, which is one of the methods in the Development Oriented Triangulation framework. This involved gathering information from various sources, including websites and published articles, to triangulate and validate my findings. By exploring multiple perspectives, I aimed to gain a comprehensive understanding of the topic.
 
 ### How does it work? 
 Web Sockets allow for real time communication between a client and server over a single persistent, bi-directional connection. 
