@@ -47,7 +47,7 @@ The approach is to gather information from different sources, websites and artic
 Web Sockets allow for real time communication between a client and server over a single persistent, bi-directional connection. 
 
 
-This means that Web Sockets make only one connection between the client and the server which stays open until either the client or the server decides to close it, and allows for both the client and the server to both receive and send data at any time. <sup>1</sup>
+This means that Web Sockets make only one connection between the client and the server which stays open until either the client or the server decides to close it, and allows for both the client and the server to both receive and send data at any time. [1]
 
 In contrast to traditional HTTP requests, which are unidirectional meaning that the client sends a request and the server sends a response, but the server can't initiate communication with the client without a new request being made. This type of connection allos for continue data transfer between the client and the server.
 
@@ -170,7 +170,7 @@ There are several limitations to the performance testing, with a major one being
 
 # References:
 
-1. Wikipedia 1 june 2022. WebSocket. Retrieved February 28 2023, from https://nl.wikipedia.org/wiki/WebSocket.
+[1]. Wikipedia 1 june 2022. WebSocket. Retrieved February 28 2023, from https://nl.wikipedia.org/wiki/WebSocket.
 
 Wikipedia 19 june 2021. Duplex (telecommunications). Retrieved February 28 2023, from https://en.wikipedia.org/wiki/Duplex_(telecommunications).
 
