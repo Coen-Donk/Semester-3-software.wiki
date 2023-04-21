@@ -49,24 +49,24 @@ Web Sockets allow for real time communication between a client and server over a
 
 This means that Web Sockets make only one connection between the client and the server which stays open until either the client or the server decides to close it, and allows for both the client and the server to both receive and send data at any time.[<sup>1</sup>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource)
 [<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html)
-In contrast to traditional HTTP requests, which are unidirectional meaning that the client sends a request and the server sends a response, but the server can't initiate communication with the client without a new request being made. This type of connection allos for continue data transfer between the client and the server.
+In contrast to traditional HTTP requests, which are unidirectional meaning that the client sends a request and the server sends a response, but the server can't initiate communication with the client without a new request being made.[<sup>1</sup>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource) This type of connection allos for continue data transfer between the client and the server. [<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html)
 
 The connection is established through a handshake process between the client and server.
 - The client sends a HTTP request to the server with a special header indicating its intention to upgrade the connection to a Web Socket.
 - The server responds with a HTTP response indicating whether the upgrade is accepted or not.
-- if it is, the connection is upgraded and both client and server can send messages to each other.
+- if it is, the connection is upgraded and both client and server can send messages to each other.[<sup>1</sup>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource)
 
-Once the connection is established, messages can be send and received by both the client and the server. Messages can be in any format (e.g. text or binary data) and can be of any size. The protocool also supports fragmentation, allowing for messages to be split up into smaller chunks and sent seperate.
+Once the connection is established, messages can be send and received by both the client and the server. Messages can be in any format (e.g. text or binary data) and can be of any size. The protocool also supports fragmentation, allowing for messages to be split up into smaller chunks and sent seperately. [<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html)
  
 ### What are the advantages and disadvantages of using Web Sockets for data transfer?
 
 #### Advantages
 
-- Low latency: Since the connection is kept open and only closed once the client specifically asks to, there's no need to establish a new connection for each request.
+- Low latency: Since the connection is kept open and only closed once the client specifically asks to, there's no need to establish a new connection for each request. [<sup>1</sup>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource)[<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html)
 
-- Bi-directional communication: As mentioned previously, data can be sent bi-directional, allowing data to be both sent and received in both directions, simultaneously.
+- Bi-directional communication: As mentioned previously, data can be sent bi-directional, allowing data to be both sent and received in both directions, simultaneously. [<sup>1</sup>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource)[<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html)
 
-- reduced overhead with connections: since only one connection is made each time (at least until the connection is closed), all information is stored and remains the entire session. e.g. DNS lookup, TCP connectoin setup and SSL negotiation. if each step is repeated continously, it means there's a lot of overhead and latency, Web sockets don't repeat the steps thanks to the persistent connection.
+- reduced overhead with connections: since only one connection is made each time (at least until the connection is closed), all information is stored and remains the entire session. e.g. DNS lookup, TCP connectoin setup and SSL negotiation. if each step is repeated continously, it means there's a lot of overhead and latency, Web sockets don't repeat the steps thanks to the persistent connection. 
 
 - Real-time updates: Web sockets allow real time updates to be pushed to the client without the need for the client to make repeated requests to the server. Typically clients have to send repeated requests at regular intervals (such as every few seconds) to check for updates, even when there's no updates. 
 
@@ -74,13 +74,13 @@ Once the connection is established, messages can be send and received by both th
 
 #### Disadvantages
  
-- Compatibility: Web sockets may not be supported on older web browsers.
+- Compatibility: Web sockets may not be supported on older web browsers. [<sup>1</sup>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource)
 
-- Security: Web sockets introduces new security concerns such as cross-siste scripting (XSS) and denail of service (DoS) attacks.
+- Security: Web sockets introduces new security concerns such as cross-siste scripting (XSS) and denail of service (DoS) attacks. [<sup>1</sup>](https://hackernoon.com/pros-and-cons-of-websocket-and-eventsource)[<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html)
 
 - Server overhead: The persistent connection has a down-side, since the connection is kept continiously it puts additional strain on the server which can impact performance.
 
-- Complexity: Web sockets are more complex than traditional HTTP requests, requiring aditional knowledge and resources.
+- Complexity: Web sockets are more complex than traditional HTTP requests, requiring aditional knowledge and resources.[<sup>2</sup>](https://www.rfwireless-world.com/Terminology/Advantages-and-Disadvantages-of-Websockets.html) [<sup>3</sup}(https://stackoverflow.com/questions/6224771/disadvantages-of-websockets)
 
 ### How does it compare to other communication protocols?
 
@@ -94,21 +94,24 @@ Once the connection is established, messages can be send and received by both th
 ### How does it work?
 
 An API (Application Programming Interface) is a set of programming instructions and standards for accessing a web-based software application or web tool. APIs define how different software components should interact and communicate with each other, allowing them to exchange data and execute tasks.
-API's typically provide a set of publicly accessible endpoints or URLs that can be accessed using HTTP requests.
+API's typically provide a set of publicly accessible endpoints or URLs that can be accessed using HTTP requests.[<sup>3</sup>](https://en.wikipedia.org/wiki/API)
 
-When an application wants to access an API, it usually first needs to obtain an access token or API key. The access token is used to authenticate the request and identify the user/application that is making the request.
+When an application wants to access an API, it usually first needs to obtain an access token or API key. The access token is used to authenticate the request and identify the user/application that is making the request.[<sup>3</sup>](https://en.wikipedia.org/wiki/API)
 
-Once an access token or api key has been obtained, the application can make HTTP requests to the API's url using a set of instructions (e.g. REST or SOAP). these requests typically include a specific set of parameters such as the type of data to retrieve or the operations to perform.
 
-When an API receives a requst it processes the request according to the parameters provided and returns a response in a JSON or XML format. this response includes the requested data,along with any other types of data (e.g. error codes, timestamps).
+Once an access token or api key has been obtained, the application can make HTTP requests to the API's url using a set of instructions (e.g. REST or SOAP). these requests typically include a specific set of parameters such as the type of data to retrieve or the operations to perform.[<sup>3</sup>](https://en.wikipedia.org/wiki/API)
+
+
+When an API receives a requst it processes the request according to the parameters provided and returns a response in a JSON or XML format. this response includes the requested data, along with any other types of data (e.g. error codes, timestamps).[<sup>3</sup>](https://en.wikipedia.org/wiki/API)
+
 
 ### What are the advantages and disadvantages of using Web Sockets for data transfer?
 
 #### Advantages
 
-- Standardization: API's provide a standardized interface for software applications to interact with each other, enabling them to exchange data in a consistent and predictable way.
+- Standardization: API's provide a standardized interface for software applications to interact with each other, enabling them to exchange data in a consistent and predictable way.[<sup>4</sup>](https://www.ibm.com/topics/api)
 
-- Flexibility: API's can be easily integrated to different software applications and services.
+- Flexibility: API's can be easily integrated to different software applications and services. [<sup>4</sup>](https://www.ibm.com/topics/api)
 
 #### Disadvantages
 
