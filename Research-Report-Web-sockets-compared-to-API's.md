@@ -168,9 +168,9 @@ There are several limitations to the performance testing, with a major one being
 - Real-world Variability
 
 
-# Sources
+# References:
 
-Wikipedia 1 june 2022. WebSocket. Retrieved February 28 2023, from https://nl.wikipedia.org/wiki/WebSocket.
+1. Wikipedia 1 june 2022. WebSocket. Retrieved February 28 2023, from https://nl.wikipedia.org/wiki/WebSocket.
 
 Wikipedia 19 june 2021. Duplex (telecommunications). Retrieved February 28 2023, from https://en.wikipedia.org/wiki/Duplex_(telecommunications).
 
