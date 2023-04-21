@@ -44,7 +44,12 @@ The following questions were answered with through Literature study (This techni
 The approach is to gather information from different sources, websites and articles published about Web Sockets.
 
 ### How does it work? 
-Web Sockets allow for real time communication between a client and server over a single persistent, bi-directional connection. This means that Web Sockets make only one connection between the client and the server which stays open until either the client or the server decides to close it, and allows for both the client and the server to both receive and send data at any time. In contrast to traditional HTTP requests, which are unidirectional meaning that the client sends a request and the server sends a response, but the server can't initiate communication with the client without a new request being made. This type of connection allos for continue data transfer between the client and the server.
+Web Sockets allow for real time communication between a client and server over a single persistent, bi-directional connection. 
+
+
+This means that Web Sockets make only one connection between the client and the server which stays open until either the client or the server decides to close it, and allows for both the client and the server to both receive and send data at any time. [@kaushal:2019]
+
+In contrast to traditional HTTP requests, which are unidirectional meaning that the client sends a request and the server sends a response, but the server can't initiate communication with the client without a new request being made. This type of connection allos for continue data transfer between the client and the server.
 
 The connection is established through a handshake process between the client and server.
 - The client sends a HTTP request to the server with a special header indicating its intention to upgrade the connection to a Web Socket.
