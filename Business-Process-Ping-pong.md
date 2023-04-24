@@ -35,7 +35,13 @@ In conclusion, by analyzing and describing the existing manual business process 
 
 ***
 
-Below you can find an image of the Business process for starting a match. 
+Below you can find an image of the Business process for starting a match with the app. 
 
 ![BPMN Match](https://user-images.githubusercontent.com/78910701/233654474-b4487125-d177-456e-b448-217157315b4f.png)
+
+Below you find the image of the business process for starting a match before the app is implemented.
+
+![Business Process Before app](https://user-images.githubusercontent.com/78910701/233987263-7de0f23e-1ba6-431c-ae41-453d538d89c5.png)
+
+This particular option may present a simpler approach. However, it lacks the ability to incorporate a rating system and increases the likelihood of losing track of the paper scorecard during the match or breaks. On the contrary, the accompanying mobile application provides a convenient feature where a match can be paused and resumed the next day, eliminating the possibility of losing track of scores. Additionally, the app automates the process of saving scores and games, requiring only a simple tap of the "scored point" button. Without the application, the task of tracking scores and games would need to be done manually.
 
