@@ -49,6 +49,10 @@ Test Objectives:
 
 Recommendations:
 
+Improve color palette:
+
+- Redesign the color of the website to keep the dark mode but find less conflicting colors.
+
 Improve Dashboard Overview: 
 
 - Add a concise description or tagline to provide clarity about the website's purpose.
