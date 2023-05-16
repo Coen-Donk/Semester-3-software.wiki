@@ -69,6 +69,10 @@ Implement Rate Limiting: Rate limiting can help prevent a DoS attack by limiting
 
 ***
 
+## 5. Conclusion
+
+***
+
 # References:
 
 [1] Priya Pedamkar (Unknown date), types of DoS attacks, retrieved on 16 may 2023 from https://www.educba.com/types-of-dos-attacks/
