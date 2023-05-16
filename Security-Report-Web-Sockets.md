@@ -17,7 +17,7 @@ What are the common types of DoS attacks and how can you protect yourself from t
 2. What are the potential consequences of a successful DoS attack?
 3. What are some practices for protecting against DoS attacks?
 4. How can you simulate a DoS attack on a local network or a test environment to understand its impact and test your defense mechanisms?
-
+5. Conclusion
 
 To answer the questions I mentioned previously, I used a literature study approach, which is one of the methods in the Development Oriented Triangulation framework. This involved gathering information from various sources, including websites and published articles, to triangulate and validate my findings. By exploring multiple perspectives, I aimed to gain a comprehensive understanding of the topic.
 
