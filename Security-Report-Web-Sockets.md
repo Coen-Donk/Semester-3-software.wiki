@@ -71,6 +71,16 @@ Implement Rate Limiting: Rate limiting can help prevent a DoS attack by limiting
 
 ## 5. Conclusion
 
+In conclusion, this research report aimed to answer the main research question: What are the common types of DoS attacks and how can you protect yourself from them? By investigating the sub-questions and utilizing a literature study approach within the Development Oriented Triangulation framework, a comprehensive understanding of the topic was achieved.
+
+The research findings identified various common types of DoS attacks, including volumetric attacks, application layer attacks, protocol attacks, and distributed denial-of-service (DDoS) attacks. These attacks exploit vulnerabilities in network bandwidth, web applications, services, and underlying protocols, aiming to overwhelm the target system or network with traffic. Techniques such as flooding the target with a high volume of requests, using spoofed IP addresses, and leveraging botnets are commonly employed.
+
+The potential consequences of a successful DoS attack were highlighted, including website downtime, lost revenue, and damaged reputation. These consequences can have severe financial and reputational impacts on organizations, particularly those reliant on online operations.
+
+To protect against DoS attacks, several best practices were recommended. Implementing firewalls and load balancers, monitoring network traffic using intrusion detection and prevention systems, employing content delivery networks (CDNs), and implementing rate limiting mechanisms were identified as effective defense strategies.
+
+By understanding the common types of DoS attacks and implementing appropriate defense strategies, individuals and organizations can enhance their resilience against these disruptive and potentially damaging cyber threats. Continued research, awareness, and proactive security measures are essential in the ongoing battle against DoS attacks.
+
 ***
 
 # References:
