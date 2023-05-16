@@ -3,6 +3,8 @@
 The aim of this research report is to explore the prevalent types of DoS attacks and identify effective strategies for safeguarding against such attacks. The report adopts the Development Oriented Triangulation (DOT) framework, which emphasizes the utilization of diverse data sources to enhance the credibility and dependability of research findings. Within the DOT framework, this study incorporates three categories of data sources: primary data, secondary data, and feedback from relevant stakeholders.
 
 Prior research has already been conducted to compare websockets with APIs. The present research report delves into the subject of DoS attacks, specifically examining their common types, while simultaneously providing insights into protecting oneself from these malicious attacks.
+
+This report will include a summary of the findings and interpretation of the results. Additionally, the report will clearly establish the connection between the research question and my individual project, provide proper citation for all sources, and present a clear conclusion.
 # Research Questions & Research approach
 
 ### Main research question: 
