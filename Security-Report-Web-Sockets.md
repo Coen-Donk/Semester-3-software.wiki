@@ -52,13 +52,13 @@ A successful DoS (Denial-of-Service) attack can have several potential consequen
 
 There are several best practices to protect against DoS attacks:
 
-Implement Firewall and Load Balancers: Firewalls and load balancers can help protect against DoS attacks by filtering incoming traffic and distributing it across multiple servers. [<sup>5</sup>]https://www.byos.io/blog/denial-of-service-attack-prevention)
+Implement Firewall and Load Balancers: Firewalls and load balancers can help protect against DoS attacks by filtering incoming traffic and distributing it across multiple servers. [<sup>5</sup>](https://www.byos.io/blog/denial-of-service-attack-prevention)
 
 Monitor Network Traffic: Monitoring network traffic can help identify abnormal traffic patterns that may indicate a DoS attack. you should use tools such as intrusion detection systems (IDS) and intrusion prevention systems (IPS) to monitor network traffic.
 
-Use Content Delivery Networks (CDNs): A CDN is a network of servers that helps distribute content across the internet. By using a CDN, you can distribute the load of incoming traffic across multiple servers, making it more difficult for a DoS attack to overwhelm a single server. [<sup>5</sup>]https://www.byos.io/blog/denial-of-service-attack-prevention)
+Use Content Delivery Networks (CDNs): A CDN is a network of servers that helps distribute content across the internet. By using a CDN, you can distribute the load of incoming traffic across multiple servers, making it more difficult for a DoS attack to overwhelm a single server. [<sup>5</sup>](https://www.byos.io/blog/denial-of-service-attack-prevention)
 
-Implement Rate Limiting: Rate limiting can help prevent a DoS attack by limiting the amount of traffic that can be sent to a server. This can help prevent a server from becoming overwhelmed by a sudden surge in traffic. [<sup>5</sup>]https://www.byos.io/blog/denial-of-service-attack-prevention)
+Implement Rate Limiting: Rate limiting can help prevent a DoS attack by limiting the amount of traffic that can be sent to a server. This can help prevent a server from becoming overwhelmed by a sudden surge in traffic. [<sup>5</sup>](https://www.byos.io/blog/denial-of-service-attack-prevention)
 
 ## 4. How can you simulate a DoS attack on a local network or a test environment to understand its impact and test your defense mechanisms?
 
