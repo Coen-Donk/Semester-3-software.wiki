@@ -40,11 +40,11 @@ To carry out a DoS attack, an attacker typically uses a range of techniques to f
 
 A successful DoS (Denial-of-Service) attack can have several potential consequences, including:
 
-- Website Downtime: The primary goal of a DoS attack is to overwhelm a website's server with traffic, rendering it unavailable to legitimate users. This results in website downtime, which can last from a few minutes to several hours or days. [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/) [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/)
+- Website Downtime: The primary goal of a DoS attack is to overwhelm a website's server with traffic, rendering it unavailable to legitimate users. This results in website downtime, which can last from a few minutes to several hours or days. [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/) 
 
-- Lost Revenue: Downtime caused by a DoS attack can result in lost revenue, especially for e-commerce websites that rely on their online presence to generate sales. If the website is down for an extended period, customers may take their business elsewhere. [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/) [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/)
+- Lost Revenue: Downtime caused by a DoS attack can result in lost revenue, especially for e-commerce websites that rely on their online presence to generate sales. If the website is down for an extended period, customers may take their business elsewhere. [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/) 
 
-- Damaged Reputation: A successful DoS attack can damage a website's reputation by making it appear unreliable and untrustworthy. This can result in a loss of customers and negative publicity. [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/) [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/)
+- Damaged Reputation: A successful DoS attack can damage a website's reputation by making it appear unreliable and untrustworthy. This can result in a loss of customers and negative publicity. [<sup>4</sup>](https://www.geeksforgeeks.org/types-of-dos-attacks/) 
 
 ***
 
