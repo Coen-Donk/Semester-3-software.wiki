@@ -99,7 +99,7 @@ I was responsible for desigining the first tests for the back-end, future tests 
 
 ![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/e22c2d6b-0f32-490a-8ea9-f11c1023399f)
 
-Together with Marijn I was responsible for setting up the dashboard to show the active matches. please see sprint 4](https://github.com/Coen-Donk/Semester-3-software/wiki/Portfolio-Group-Project#sprint-4) for more details. Below you can see a code snippet of the HTML and an image of the first draft for the Active matches.
+Together with Marijn I was responsible for setting up the dashboard to show the active matches. [please see sprint 4](https://github.com/Coen-Donk/Semester-3-software/wiki/Portfolio-Group-Project#sprint-4) for more details. Below you can see a code snippet of the HTML and an image of the first draft for the Active matches.
 
 ![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/ef163cc2-30f0-48f3-8a12-ba471acf565f)
 
