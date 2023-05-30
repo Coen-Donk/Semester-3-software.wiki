@@ -49,3 +49,59 @@ For the project delivery of sprint 2, I initially didn't have much faith in our 
 Surprising the feedback was quite positive, as Kaj stated that it's normal for the group to not have a good estimate of how many story points they can handle each sprint.
 
 On our deliverable of what we could show, Kaj didn't agree with our design of having static buttons at the top of the page, and instead suggested that we'd use the hamburger design pattern to make it easier for a user to navigate throughout the application. We also received the advise to devise tests for each user story, to ensure that anything that got shown was thoroughly tested and in qood quality. 
+
+
+### Sprint 3
+
+For sprint 3 we continued our work on the user stories we were assigned, but made it clear to ourselfs that we had to finish the user stories we already were tasked with the previous sprint, Live score and Nieuwe wedstrijd. 
+
+Before I continued with the task I was assigned to, I first set up the tests for the API. As there was only my login function, I was the only one responsible for now. The current API wasn't designed very well, as we accessed the Database straight from the main controller which isn't good practice. I thus created a DAL layer in which the database is now accessed. This also allowed me to create tests that used a mock-up database, while the main application continued to use the actual database. 
+
+I was tasked together with Marijn to finish up the Live score part, but quickly encountered a problem where I didn't know how to properly load the current logged in user's email from the JWT token. Eventually I overheard the others were working with something called "local storage" which fixed my problem completely, and together with marijn we managed to finish our task before the end of the sprint.
+
+### Ending of sprint 3 
+
+Sadly, I was only available for the actual presentation of the ending, but not the feedback due to having to leave for an internship meeting. Nonetheless we almost finished everything for this sprint, excluding the "nieuwe wedstrijd" user story which had one task left. 
+
+
+### Sprint 4
+
+For sprint four we received two new user stories: "Vast stellen score" and "Score". We also noticed that there were a lot of bugs litered across the application, and couldn't keep ignoring them. Which is why we decided to first fix all the bugs we encountered and then move on to the tasks. As I wasn't at the end of sprint 3, I wasn't assigned to this task. 
+
+Instead I was assigned together with marijn to create a dashboard, which gave an overview of all active matches. Because of some confusion we both ended up working on the exact same task, but through sheer luck I only finished the UI design, and marijn finished the back-end part. 
+
+
+***
+
+### My contributions to the project:
+
+Google-login:
+
+I designed and implemented the google-login system which the client requested at the beginning of the sprint. Please see [sprint 1](https://github.com/Coen-Donk/Semester-3-software/wiki/Portfolio-Group-Project#sprint-1) for more details. Below you can also see a code snippet of the login function. 
+
+![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/66149afb-475b-4d98-be94-bfd62b25f3fa)
+
+First back-end:
+
+I also created the first version of the api (not deploying it) that we eventually used for the definitive api. I created it to finish the google-login function. Please see [sprint 1](https://github.com/Coen-Donk/Semester-3-software/wiki/Portfolio-Group-Project#sprint-1) for more details. for more details. Below you can also see a code snippet of the login function in the back-end. 
+
+![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/2684bb79-8c02-4c5f-ac46-75958024ba34)
+
+
+Live-score back-end. 
+
+I was responsible for designing the back-end for the live-score which was eventually combined with Marijn's front-end. Please see [sprint 2](https://github.com/Coen-Donk/Semester-3-software/wiki/Portfolio-Group-Project#sprint-2) for more details. Below you can also see a code snippet of the Live-score function. 
+
+![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/0e0dbbb9-5eef-4e8d-b7e2-cf6254b407d1)
+
+First set up of back-end tests. 
+I was responsible for desigining the first tests for the back-end, future tests were designed by multiple people. please see [sprint 3](https://github.com/Coen-Donk/Semester-3-software/wiki/Portfolio-Group-Project#sprint-3) for more details. Below you can see a code snippet of the tests. 
+
+![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/e22c2d6b-0f32-490a-8ea9-f11c1023399f)
+
+Together with Marijn I was responsible for setting up the dashboard to show the active matches. please see sprint 4](https://github.com/Coen-Donk/Semester-3-software/wiki/Portfolio-Group-Project#sprint-4) for more details. Below you can see a code snippet of the HTML and an image of the first draft for the Active matches.
+
+![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/ef163cc2-30f0-48f3-8a12-ba471acf565f)
+
+![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/08ee087f-134e-416b-8e6f-fbd9f493ec92)
+
