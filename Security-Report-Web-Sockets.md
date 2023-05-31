@@ -94,3 +94,37 @@ By understanding the common types of DoS attacks and implementing appropriate de
 [4] Supriya Saxena, (Unknown data), types of DoS attacks, retrieved on 16 may 2023 from https://www.geeksforgeeks.org/types-of-dos-attacks/
 
 [5] BYOS (unknown data). Denial-of-service (DoS) Attack Prevention: The Definitive Guide, retrieved on 16 may 2023 from https://www.byos.io/blog/denial-of-service-attack-prevention
+
+
+
+***
+
+Due to time constraints I am unable to properly delve into the practical side of this research. Howver as I do want to show that I understand the triangulation that is used with the DOT framework, you can find a research plan below. This research plan shows how I _would_ have done my entire research to triangulate the results and form a concrete conclusion. 
+
+1. Literature Study:
+
+- Conduct an extensive literature study to gather information on web sockets, their functioning, and DoS attacks.
+- Explore a wide range of articles, online resources, and expert opinions to gain insights into the topic.
+- Identify key concepts, theories, and best practices related to web sockets and DoS attacks.
+
+2. Security Test and A/B testing (Lab Method):
+
+- Set up a controlled test environment to conduct a security test on a WebSocket application.
+- Develop a WebSocket application and configure it for testing.
+- Design and implement various scenarios to evaluate the security of the WebSocket implementation.
+- Begin by testing an unsecured WebSocket and progress to applying different techniques and security measures as mentioned in the report.
+- Perform A/B testing to compare the results between the unsecured WebSocket and the secured WebSocket.
+
+3. Data Analysis:
+
+- Collect and analyze data from the lab testing.
+- Measure and compare the performance, security, and resilience of the unsecured WebSocket and the secured WebSocket.
+- Evaluate the effectiveness of the applied techniques and security measures in mitigating DoS attacks on WebSocket applications.
+- Use appropriate statistical analysis, visualization, and data interpretation techniques to draw meaningful insights.
+
+4. Conclusion:
+
+- Combine the findings from the literature study and the security test to draw a comprehensive conclusion.
+- Assess the strengths and limitations of the applied techniques and security measures.
+- Discuss the implications of the results in the context of safeguarding against DoS attacks on WebSocket applications.
+- Identify potential areas for further improvement and suggest recommendations for enhancing security measures.
