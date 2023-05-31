@@ -99,6 +99,8 @@ By understanding the common types of DoS attacks and implementing appropriate de
 
 ***
 
+# Research plan Security Report
+
 Due to time constraints I am unable to properly delve into the practical side of this research. Howver as I do want to show that I understand the triangulation that is used with the DOT framework, you can find a research plan below. This research plan shows how I _would_ have done my entire research to triangulate the results and form a concrete conclusion. 
 
 1. Literature Study:
