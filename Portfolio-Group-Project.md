@@ -70,6 +70,19 @@ For sprint four we received two new user stories: "Vast stellen score" and "Scor
 
 Instead I was assigned together with marijn to create a dashboard, which gave an overview of all active matches. Because of some confusion we both ended up working on the exact same task, but through sheer luck I only finished the UI design, and marijn finished the back-end part. 
 
+Thankfully, we didn't spend a lot of time in connecting these two together. The only thing we didn't manage to complete in time was the live updating of the page.
+
+### Ending of sprint 4
+
+Despite our success with the task, the ending of this sprint didn't go that well. Ard and Jaimy left this sprint due to other issues. But ard, despite saying that he'd finish all the bugs and some other tasks, didn't do anything the sprint and just left. One of these bugfixes included showing all pages which meant that we couldn't fully present our presentation which was quite unfortunate.
+
+### Sprint 5
+
+This was the final sprint, and thus we only received two tasks this sprint: the rating user story, and the request that it was possible to complete a match. Start it, play it and finish it, without any bugs. It didn't matter if it didn't look right, as long as it was possible.
+
+Me and marijn were responsible for the rating user story, and burak and Tim would complete the left over tasks of the other user stories (Which were just a couple tasks)
+
+A problem we ran into however was that for the completion of the match, we encountered quite a lot of bugs, and even some weird bugs which took quite some time to fix. Nonetheless we managed to complete this sprint quite easily and with no other problems. The demo itself on the company and with samuel also went quite well, and the only thing I felt is that if we had the spirit of this sprint, we could've made a much better application than we did. Nonetheless I still learned a lot this group project.
 
 ***
 
@@ -104,4 +117,9 @@ Together with Marijn I was responsible for setting up the dashboard to show the 
 ![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/ef163cc2-30f0-48f3-8a12-ba471acf565f)
 
 ![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/08ee087f-134e-416b-8e6f-fbd9f493ec92)
+
+
+Together with Marijn I ws responsible for setting up the rating system for the matches, both winner and loser. As this was the last task left we had, we had to sadly work together since every task had to be made in the same file. I assisted marijn in thinking of ways to properly integrate the saving of the rating with the database, but Marijn created the Case system as seen below. 
+
+![image](https://github.com/Coen-Donk/Semester-3-software/assets/78910701/02e110e9-7e51-4abc-802f-7cae5cbb6e91)
 
